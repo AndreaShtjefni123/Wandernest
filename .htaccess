@@ -1,0 +1,7 @@
+# Redirect index.html to index.php
+DirectoryIndex index.php index.html
+
+# Redirect any requests for index.html to index.php
+RewriteEngine On
+RewriteBase /Wandernest/
+RewriteRule ^index\.html$ index.php [L,R=301]
